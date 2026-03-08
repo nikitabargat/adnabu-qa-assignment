@@ -71,3 +71,6 @@ https://adnabu-store-assignment1.myshopify.com
 
 Password:
 AdNabuQA
+
+## Test Report
+A sample test execution report generated using pytest-html is included in the repository as `report.html`.
